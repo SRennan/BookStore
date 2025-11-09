@@ -1,0 +1,23 @@
+﻿** Aspectos destacados
+     Tablas que se volverán a crear con los datos migrados
+       Ninguno
+     Índices clúster que se van a quitar
+       Ninguno
+     Índices clúster que se van a crear
+       Ninguno
+     Posibles incidencias de datos
+       Ninguno
+
+** Acciones del usuario
+     Crear
+       [dbo].[book_language] (Tabla)
+       [dbo].[country] (Tabla)
+       [dbo].[cust_order] (Tabla)
+       [dbo].[customer] (Tabla)
+       [dbo].[customer_address] (Tabla)
+       [dbo].[order_history] (Tabla)
+       [dbo].[order_line] (Tabla)
+       [dbo].[order_status] (Tabla)
+       [dbo].[publisher] (Tabla)
+
+** Acciones de compatibilidad

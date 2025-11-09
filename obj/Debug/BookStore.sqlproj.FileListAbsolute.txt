@@ -1,0 +1,6 @@
+C:\Users\Renan\Documents\Modulo_5\BookStore\BookStore\BookStore\bin\Debug\BookStore.dacpac
+C:\Users\Renan\Documents\Modulo_5\BookStore\BookStore\BookStore\bin\Debug\BookStore.dll
+C:\Users\Renan\Documents\Modulo_5\BookStore\BookStore\BookStore\bin\Debug\BookStore.pdb
+C:\Users\Renan\Documents\Modulo_5\BookStore\BookStore\BookStore\obj\Debug\BookStore.sqlproj.AssemblyReference.cache
+C:\Users\Renan\Documents\Modulo_5\BookStore\BookStore\BookStore\obj\Debug\BookStore.dll
+C:\Users\Renan\Documents\Modulo_5\BookStore\BookStore\BookStore\obj\Debug\BookStore.pdb
